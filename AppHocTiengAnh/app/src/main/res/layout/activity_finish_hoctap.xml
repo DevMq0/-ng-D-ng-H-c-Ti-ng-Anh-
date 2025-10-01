@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/background_menu"
+    android:gravity="center"
+    android:padding="16dp">
+
+    <ImageView
+        android:id="@+id/imgtrophy"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:src="@drawable/ic_trophy"
+        android:layout_marginBottom="32dp"
+        android:contentDescription="@string/achievements"/>
+
+    <TextView
+        android:id="@+id/txtcongrats"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/congratulations"
+        android:textSize="30sp"
+        android:textColor="@color/colorPrimary2"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/txtquestiontrue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="24sp"
+        android:textColor="@color/colorPrimary2"
+        android:layout_marginTop="16dp"/>
+
+    <TextView
+        android:id="@+id/txtfinaltext"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="24sp"
+        android:textColor="@color/colorPrimary2"
+        android:layout_marginTop="16dp"/>
+
+    <TextView
+        android:id="@+id/tvPoints"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="36sp"
+        android:textColor="@color/colorPrimary2"
+        android:textStyle="bold"
+        android:layout_marginTop="24dp"/>
+
+    <Button
+        android:id="@+id/btnReturn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/return_home"
+        android:background="@drawable/button_3"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="32dp"
+        android:padding="12dp"/>
+</LinearLayout>

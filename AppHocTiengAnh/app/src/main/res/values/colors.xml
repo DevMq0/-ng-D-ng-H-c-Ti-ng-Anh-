@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimary2">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="colorAccent">#FF4081</color>
+    <color name="colorPurple">#9C27B0</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray">#808080</color>
+    <color name="light_gray">#E0E0E0</color>
+
+    <!-- Màu nền và text -->
+    <color name="background_color">#F5F5F5</color>
+    <color name="color_white">#FFFFFF</color>
+    <color name="shadow_color">#33000000</color>
+    <color name="ligth_medium_gray">#CCCCCC</color>
+    <color name="textHeadline">#212121</color>
+    <color name="textBody">#757575</color>
+
+    <!-- Màu bị thiếu từ lỗi build -->
+    <color name="darkOrange">#FF8C00</color>
+    <color name="textDescription">#666666</color>
+</resources>

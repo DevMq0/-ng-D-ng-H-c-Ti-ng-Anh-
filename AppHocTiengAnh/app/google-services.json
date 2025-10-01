@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "841419090863",
+    "project_id": "apphoctienganh-b21f6",
+    "storage_bucket": "apphoctienganh-b21f6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:841419090863:android:ec74747e47dcfa71e5dd5a",
+        "android_client_info": {
+          "package_name": "com.example.apphoctienganh"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwvlpGnSsiMoUDnbnSQ7ikoOL5MWeYAd8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

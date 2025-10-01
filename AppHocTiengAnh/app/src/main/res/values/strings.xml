@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">App Học Tiếng Anh</string>
+    <string name="points_format">%d điểm</string>
+    <string name="forgot_password_title">Quên mật khẩu</string>
+    <string name="email_hint">Nhập địa chỉ email của bạn</string>
+    <string name="reset_password">Đặt lại mật khẩu</string>
+
+    <!-- Missing strings from FillBlanksActivity -->
+    <string name="question_count_format" formatted="false">Câu %d/%d</string>
+    <string name="correct_answer">Đáp án đúng!</string>
+    <string name="wrong_answer">Đáp án sai!</string>
+
+    <!-- Activity strings -->
+    <string name="back">Quay lại</string>
+    <string name="achievements">Thành tích</string>
+    <string name="overview">Tổng quan</string>
+    <string name="words_learned">Từ đã học</string>
+    <string name="total_points">Tổng điểm</string>
+    <string name="rank">Xếp hạng</string>
+    <string name="arrange_sentences">Sắp xếp câu</string>
+
+    <!-- Vocabulary strings -->
+    <string name="word_type_format">(%s)</string>
+    <string name="score_format">Điểm: %d</string>
+    <string name="word_count">Số từ: %d</string>
+    <string name="submit">Gửi</string>
+    <string name="fill_in_blank_exercises">Bài tập điền từ</string>
+
+    <!-- Vocabulary Learning -->
+    <string name="vocabulary_learning">Học từ vựng</string>
+
+    <!-- Login Activity -->
+    <string name="app_logo">Logo ứng dụng</string>
+    <string name="sign_in_to_continue">Đăng nhập để tiếp tục</string>
+    <string name="password">Mật khẩu</string>
+    <string name="forgot_password">Quên mật khẩu?</string>
+    <string name="login">Đăng nhập</string>
+    <string name="register_prompt">Chưa có tài khoản? Đăng ký ngay</string>
+
+    <!-- Profile Activity -->
+    <string name="personal_info">Thông tin cá nhân</string>
+    <string name="edit_info">Chỉnh sửa thông tin</string>
+    <string name="achievements_title">Thành tích</string>
+    <string name="total_score">Tổng điểm</string>
+    <string name="streak_days">Ngày liên tiếp</string>
+    <string name="view_achievements">Xem thành tích</string>
+
+    <!-- Ranking -->
+    <string name="ranking">Xếp hạng</string>
+
+    <!-- Review -->
+    <string name="review_vocabulary">Ôn tập từ vựng</string>
+    <string name="progress_count" formatted="false">Tiến độ: %d/%d</string>
+    <string name="restart">Bắt đầu lại</string>
+    <string name="complete">Hoàn thành</string>
+
+    <!-- Settings -->
+    <string name="settings">Cài đặt</string>
+    <string name="sound_settings">Cài đặt âm thanh</string>
+    <string name="enable_sound">Bật âm thanh</string>
+    <string name="auto_pronunciation">Tự động phát âm</string>
+    <string name="notification_settings">Cài đặt thông báo</string>
+    <string name="study_reminder">Nhắc nhở học tập</string>
+    <string name="achievement_notification">Thông báo thành tích</string>
+
+    <!-- Word Matters -->
+    <string name="arrange_letters">Sắp xếp chữ cái</string>
+    <string name="vocabulary_image">Hình ảnh từ vựng</string>
+    <string name="listen_audio">Nghe âm thanh</string>
+    <string name="answer_hint">Gợi ý đáp án</string>
+    <string name="answer_field_description">Trường nhập đáp án</string>
+
+    <!-- Navigation -->
+    <string name="nav_header_desc">Mô tả header</string>
+    <string name="nav_header_title">Tiêu đề navigation</string>
+    <string name="nav_header_subtitle">Phụ đề navigation</string>
+    <string name="user_profile_image">Ảnh đại diện người dùng</string>
+
+    <!-- Menu -->
+    <string name="menu_home">Trang chủ</string>
+    <string name="menu_profile">Hồ sơ</string>
+    <string name="menu_achievements">Thành tích</string>
+
+    <!-- Vocabulary Items -->
+    <string name="word">Từ</string>
+    <string name="meaning">Nghĩa</string>
+    <string name="play_pronunciation">Phát âm</string>
+    <string name="mark_as_remembered">Đánh dấu đã nhớ</string>
+
+    <!-- Quiz strings -->
+    <string name="question">Câu hỏi</string>
+    <string name="answer_choice">Lựa chọn</string>
+    <string name="answer_content_description">Đáp án</string>
+    <string name="question_format" formatted="false">Câu %d/%d</string>
+    <string name="congratulations">Chúc mừng!</string>
+    <string name="your_score">Điểm của bạn: %d</string>
+    <string name="correct_answers" formatted="false">Đáp án đúng: %d/%d</string>
+    <string name="try_again">Thử lại</string>
+    <string name="back_to_menu">Về menu</string>
+    <string name="point_image">Hình điểm</string>
+
+    <!-- Profile editing -->
+    <string name="back_button">Quay lại</string>
+    <string name="vocabulary_list">Danh sách từ vựng</string>
+    <string name="practice">Luyện tập</string>
+    <string name="edit_profile">Chỉnh sửa hồ sơ</string>
+    <string name="profile_image">Ảnh đại diện</string>
+    <string name="change_avatar">Đổi ảnh đại diện</string>
+    <string name="full_name">Họ tên</string>
+    <string name="enter_full_name">Nhập họ tên</string>
+    <string name="phone_number">Số điện thoại</string>
+    <string name="enter_phone_number">Nhập số điện thoại</string>
+    <string name="email">Email</string>
+    <string name="enter_email">Nhập email</string>
+    <string name="save_changes">Lưu thay đổi</string>
+    <string name="change_password">Đổi mật khẩu</string>
+
+    <!-- Fill in blank -->
+    <string name="favorite_words">Từ yêu thích</string>
+    <string name="fill_in_blank">Điền khuyết</string>
+    <string name="type_answer">Nhập đáp án</string>
+    <string name="play_sound">Phát âm thanh</string>
+    <string name="quit">Thoát</string>
+    <string name="return_home">Về trang chủ</string>
+
+    <!-- Missing strings from FinishDKActivity -->
+    <string name="question_count" formatted="false">Câu hỏi đúng: %d/%d</string>
+    <string name="final_result">Kết quả cuối cùng</string>
+    <string name="almost_there">Gần hoàn thành rồi!</string>
+    <string name="good_luck">Chúc bạn may mắn!</string>
+    <string name="score_value">Điểm: %d</string>
+
+    <!-- Missing strings from WordMattersActivity -->
+    <string name="word_format">Từ: %s</string>
+    <string name="word_count_format" formatted="false">Từ %d/%d</string>
+</resources>

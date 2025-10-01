@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="16dp"
+    android:background="?android:attr/selectableItemBackground"
+    android:gravity="center_vertical">
+
+    <!-- Icon cho bài điền khuyết -->
+    <ImageView
+        android:id="@+id/imgIcon"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:src="@drawable/ic_fill_blanks"
+        android:layout_marginEnd="16dp"
+        android:contentDescription="Icon bài điền khuyết"
+        android:scaleType="fitCenter" />
+
+    <!-- Thông tin bài điền khuyết -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/txtTenBoTuVung"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tên bài điền khuyết"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:maxLines="2"
+            android:ellipsize="end" />
+
+        <TextView
+            android:id="@+id/txtSoLuongCau"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Số câu hỏi"
+            android:textSize="14sp"
+            android:textColor="@color/textDescription"
+            android:layout_marginTop="4dp"
+            android:maxLines="1"
+            android:ellipsize="end" />
+
+    </LinearLayout>
+
+    <!-- Mũi tên chỉ việc có thể click -->
+    <ImageView
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/ic_right"
+        android:layout_marginStart="8dp"
+        android:contentDescription="Xem chi tiết"
+        android:scaleType="fitCenter" />
+
+</LinearLayout>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="16dp"
+    android:background="@drawable/rounded_box">
+
+    <!-- Phần thông tin từ vựng -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_marginEnd="8dp">
+
+        <!-- Từ tiếng Anh -->
+        <TextView
+            android:id="@+id/txtWord"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Word"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/textHeadline"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Phiên âm -->
+        <TextView
+            android:id="@+id/txtPhonetic"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="/wɜːrd/"
+            android:textSize="14sp"
+            android:textColor="@color/textBody"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Nghĩa tiếng Việt -->
+        <TextView
+            android:id="@+id/txtMeaning"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Từ, từ ngữ"
+            android:textSize="16sp"
+            android:textColor="@color/textHeadline" />
+
+    </LinearLayout>
+
+    <!-- Nút phát âm -->
+    <ImageView
+        android:id="@+id/imgSound"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/ic_volume"
+        android:contentDescription="Phát âm"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        android:padding="8dp"
+        android:layout_gravity="center_vertical" />
+
+</LinearLayout>
